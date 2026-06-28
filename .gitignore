@@ -1,0 +1,13 @@
+# PlatformIO
+.pio/
+.clang_format
+.vscode/
+
+# Build artifacts
+*.bin
+*.elf
+*.map
+
+# OS specific
+.DS_Store
+Thumbs.db
